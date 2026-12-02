@@ -1,6 +1,6 @@
 # 宝可梦缺图清单（待补）
 
-> 生成: 2026-11-12 | 由 `scripts/check_sprites.py` + `scripts/make_missing_report.py` 生成，别手改
+> 生成: 2026-12-02 | 由 `scripts/check_sprites.py` + `scripts/make_missing_report.py` 生成，别手改
 > 槽位缩写：APN/APS=动图普通/闪光（pokeos）、ADN/ADS=动图普通/闪光（showdown）、
 > SPN/SPS=静态普通/闪光（pokeos）、SDN/SDS=静态普通/闪光（showdown）
 
@@ -10,50 +10,35 @@
 |---|---|---|
 | APN `animated/pokeos/normal` | 13 | 1292 |
 | APS `animated/pokeos/shiny` | 21 | 1284 |
-| ADN `animated/showdown/normal` | 37 | 1268 |
-| ADS `animated/showdown/shiny` | 67 | 1238 |
+| ADN `animated/showdown/normal` | 3 | 1302 |
+| ADS `animated/showdown/shiny` | 3 | 1302 |
 | SPN `static/pokeos/normal` | 0 | 1305 |
 | SPS `static/pokeos/shiny` | 3 | 1302 |
 | SDN `static/showdown/normal` | 22 | 1283 |
 | SDS `static/showdown/shiny` | 22 | 1283 |
 
-合计缺 **185** 个槽位（共 73 只，dex 条目 1305）。
+合计缺 **87** 个槽位（共 41 只，dex 条目 1305）。
 
-## DLC 新 Mega（源站未补）（33 只）
+## DLC 新 Mega（源站未补）（18 只）
 
-- `#26` 超级雷丘X（`raichu-mega-x`）缺：ADS,SDN,SDS
-- `#26` 超级雷丘Y（`raichu-mega-y`）缺：ADS,SDN,SDS
-- `#358` 超级风铃铃（`chimecho-mega`）缺：ADS
-- `#398` 超级姆克鹰（`staraptor-mega`）缺：ADS,SDN,SDS
-- `#485` 超级席多蓝恩（`heatran-mega`）缺：ADN,ADS,SDN,SDS
-- `#491` 超级达克莱伊（`darkrai-mega`）缺：ADN,ADS,SDN,SDS
-- `#530` 超级龙头地鼠（`excadrill-mega`）缺：ADS
-- `#545` 超级蜈蚣王（`scolipede-mega`）缺：ADS,SDN,SDS
-- `#560` 超级头巾混混（`scrafty-mega`）缺：ADS,SDN,SDS
-- `#604` 超级麻麻鳗鱼王（`eelektross-mega`）缺：ADS,SDN,SDS
-- `#609` 超级水晶灯火灵（`chandelure-mega`）缺：ADS
-- `#623` 超级泥偶巨人（`golurk-mega`）缺：ADS
-- `#652` 超级布里卡隆（`chesnaught-mega`）缺：ADS
-- `#655` 超级妖火红狐（`delphox-mega`）缺：ADS
-- `#658` 超级甲贺忍蛙（`greninja-mega`）缺：ADS
-- `#668` 超级火炎狮（`pyroar-mega`）缺：ADS,SDN,SDS
-- `#670` 超级花叶蒂（`floette-mega`）缺：ADS
-- `#678` 超级超能妙喵（`meowstic-mega`）缺：ADN,ADS,SDN,SDS
-- `#687` 超级乌贼王（`malamar-mega`）缺：ADS,SDN,SDS
-- `#689` 超级龟足巨铠（`barbaracle-mega`）缺：ADS,SDN,SDS
-- `#691` 超级毒藻龙（`dragalge-mega`）缺：ADS,SDN,SDS
-- `#701` 超级摔角鹰人（`hawlucha-mega`）缺：ADS
-- `#718` 超级基格尔德（`zygarde-mega`）缺：ADN,ADS,SDN,SDS
-- `#740` 超级好胜毛蟹（`crabominable-mega`）缺：ADS
-- `#768` 超级具甲武者（`golisopod-mega`）缺：ADN,ADS
-- `#780` 超级老翁龙（`drampa-mega`）缺：ADS
-- `#801` 超级玛机雅娜(现在的颜色)（`magearna-mega`）缺：ADN,ADS,SDN,SDS
-- `#807` 超级捷拉奥拉（`zeraora-mega`）缺：ADN,ADS,SDN,SDS
-- `#870` 超级列阵兵（`falinks-mega`）缺：ADS,SDN,SDS
-- `#952` 超级狠辣椒（`scovillain-mega`）缺：ADS
-- `#970` 超级晶光花（`glimmora-mega`）缺：ADS
-- `#978` 超级米立龙(上弓姿势)（`tatsugiri-mega`）缺：ADN,ADS,SDN,SDS
-- `#998` 超级戟脊龙（`baxcalibur-mega`）缺：ADN,ADS
+- `#26` 超级雷丘X（`raichu-mega-x`）缺：SDN,SDS
+- `#26` 超级雷丘Y（`raichu-mega-y`）缺：SDN,SDS
+- `#398` 超级姆克鹰（`staraptor-mega`）缺：SDN,SDS
+- `#485` 超级席多蓝恩（`heatran-mega`）缺：SDN,SDS
+- `#491` 超级达克莱伊（`darkrai-mega`）缺：SDN,SDS
+- `#545` 超级蜈蚣王（`scolipede-mega`）缺：SDN,SDS
+- `#560` 超级头巾混混（`scrafty-mega`）缺：SDN,SDS
+- `#604` 超级麻麻鳗鱼王（`eelektross-mega`）缺：SDN,SDS
+- `#668` 超级火炎狮（`pyroar-mega`）缺：SDN,SDS
+- `#678` 超级超能妙喵（`meowstic-mega`）缺：SDN,SDS
+- `#687` 超级乌贼王（`malamar-mega`）缺：SDN,SDS
+- `#689` 超级龟足巨铠（`barbaracle-mega`）缺：SDN,SDS
+- `#691` 超级毒藻龙（`dragalge-mega`）缺：SDN,SDS
+- `#718` 超级基格尔德（`zygarde-mega`）缺：SDN,SDS
+- `#801` 超级玛机雅娜(现在的颜色)（`magearna-mega`）缺：SDN,SDS
+- `#807` 超级捷拉奥拉（`zeraora-mega`）缺：SDN,SDS
+- `#870` 超级列阵兵（`falinks-mega`）缺：SDN,SDS
+- `#978` 超级米立龙(上弓姿势)（`tatsugiri-mega`）缺：SDN,SDS
 
 ## Gen10（新作，源站只有静态普通图）（3 只）
 
@@ -67,45 +52,28 @@
 
 ## 皮卡丘帽子（闪光动图源站没有）（8 只）
 
-- `#25` 皮卡丘(阿罗拉帽子)（`pikachu-alola`）缺：APS,ADS
-- `#25` 皮卡丘(丰缘帽子)（`pikachu-hoenn`）缺：APS,ADS
-- `#25` 皮卡丘(卡洛斯帽子)（`pikachu-kalos`）缺：APS,ADS
-- `#25` 皮卡丘(初始帽子)（`pikachu-original`）缺：APS,ADS
+- `#25` 皮卡丘(阿罗拉帽子)（`pikachu-alola`）缺：APS
+- `#25` 皮卡丘(丰缘帽子)（`pikachu-hoenn`）缺：APS
+- `#25` 皮卡丘(卡洛斯帽子)（`pikachu-kalos`）缺：APS
+- `#25` 皮卡丘(初始帽子)（`pikachu-original`）缺：APS
 - `#25` 皮卡丘(就决定是你的帽子)（`pikachu-partner`）缺：APS
-- `#25` 皮卡丘(神奥帽子)（`pikachu-sinnoh`）缺：APS,ADS
-- `#25` 皮卡丘(合众帽子)（`pikachu-unova`）缺：APS,ADS
-- `#25` 皮卡丘(世界帽子)（`pikachu-world`）缺：APN,APS,ADN,ADS
+- `#25` 皮卡丘(神奥帽子)（`pikachu-sinnoh`）缺：APS
+- `#25` 皮卡丘(合众帽子)（`pikachu-unova`）缺：APS
+- `#25` 皮卡丘(世界帽子)（`pikachu-world`）缺：APN,APS
 
 ## 超极巨化（动图源站没有）（7 只）
 
-- `#3` 超极巨化妙蛙花（`venusaur-gmax`）缺：APN,APS,ADN,ADS
-- `#9` 超极巨化水箭龟（`blastoise-gmax`）缺：APN,APS,ADN,ADS
-- `#812` 超极巨化轰擂金刚猩（`rillaboom-gmax`）缺：APN,APS,ADN,ADS
-- `#815` 超极巨化闪焰王牌（`cinderace-gmax`）缺：APN,APS,ADN,ADS
+- `#3` 超极巨化妙蛙花（`venusaur-gmax`）缺：APN,APS
+- `#9` 超极巨化水箭龟（`blastoise-gmax`）缺：APN,APS
+- `#812` 超极巨化轰擂金刚猩（`rillaboom-gmax`）缺：APN,APS
+- `#815` 超极巨化闪焰王牌（`cinderace-gmax`）缺：APN,APS
 - `#818` 超极巨化千面避役（`inteleon-gmax`）缺：APN,APS
 - `#844` 超极巨化沙螺蟒（`sandaconda-gmax`）缺：APN
-- `#892` 超极巨化武道熊师(一击流)（`urshifu-gmax`）缺：APN,APS,ADN,ADS
+- `#892` 超极巨化武道熊师(一击流)（`urshifu-gmax`）缺：APN,APS
 
-## 其他（21 只）
+## 其他（4 只）
 
-- `#483` 帝牙卢卡(起源)（`dialga-origin`）缺：ADN,ADS
-- `#484` 帕路奇亚(起源)（`palkia-origin`）缺：ADN,ADS
-- `#550` 野蛮鲈鱼(红条纹)（`basculin-red-striped`）缺：ADN,ADS,SDN,SDS
+- `#550` 野蛮鲈鱼(红条纹)（`basculin-red-striped`）缺：SDN,SDS
 - `#890` 无极汰那(无极巨化)（`eternatus-eternamax`）缺：APN,APS
-- `#990` 铁辙迹（`iron-treads`）缺：ADN,ADS
-- `#991` 铁包袱（`iron-bundle`）缺：ADN,ADS
-- `#992` 铁臂膀（`iron-hands`）缺：ADN,ADS
-- `#993` 铁脖颈（`iron-jugulis`）缺：ADN,ADS
-- `#994` 铁毒蛾（`iron-moth`）缺：ADN,ADS
-- `#995` 铁荆棘（`iron-thorns`）缺：ADN,ADS
-- `#1006` 铁武者（`iron-valiant`）缺：ADN,ADS
-- `#1008` 密勒顿（`miraidon`）缺：ADN,ADS
-- `#1010` 铁斑叶（`iron-leaves`）缺：ADN,ADS
-- `#1017` 厄诡椪(碧草面具)（`ogerpon`）缺：ADN,ADS
-- `#1017` 厄诡椪(础石面具)（`ogerpon-cornerstone`）缺：ADN,ADS
-- `#1017` 厄诡椪(火灶面具)（`ogerpon-hearthflame`）缺：ADN,ADS
-- `#1017` 厄诡椪(水井面具)（`ogerpon-wellspring`）缺：ADN,ADS
-- `#1022` 铁磐岩（`iron-boulder`）缺：ADN,ADS
-- `#1023` 铁头壳（`iron-crown`）缺：ADN,ADS
 - `#1024` 太乐巴戈斯(普通)（`terapagos`）缺：APS
-- `#1025` 桃歹郎（`pecharunt`）缺：APS,ADN,ADS
+- `#1025` 桃歹郎（`pecharunt`）缺：APS
