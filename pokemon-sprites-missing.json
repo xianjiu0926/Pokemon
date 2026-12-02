@@ -37,12 +37,12 @@
    "missing": 3
   },
   "static-showdown-normal": {
-   "have": 1283,
-   "missing": 22
+   "have": 1302,
+   "missing": 3
   },
   "static-showdown-shiny": {
-   "have": 1283,
-   "missing": 22
+   "have": 1302,
+   "missing": 3
   }
  },
  "missing": {
@@ -273,101 +273,6 @@
   ],
   "static-showdown-normal": [
    {
-    "no": 26,
-    "name": "超级雷丘X",
-    "en": "raichu-mega-x"
-   },
-   {
-    "no": 26,
-    "name": "超级雷丘Y",
-    "en": "raichu-mega-y"
-   },
-   {
-    "no": 398,
-    "name": "超级姆克鹰",
-    "en": "staraptor-mega"
-   },
-   {
-    "no": 485,
-    "name": "超级席多蓝恩",
-    "en": "heatran-mega"
-   },
-   {
-    "no": 491,
-    "name": "超级达克莱伊",
-    "en": "darkrai-mega"
-   },
-   {
-    "no": 545,
-    "name": "超级蜈蚣王",
-    "en": "scolipede-mega"
-   },
-   {
-    "no": 550,
-    "name": "野蛮鲈鱼(红条纹)",
-    "en": "basculin-red-striped"
-   },
-   {
-    "no": 560,
-    "name": "超级头巾混混",
-    "en": "scrafty-mega"
-   },
-   {
-    "no": 604,
-    "name": "超级麻麻鳗鱼王",
-    "en": "eelektross-mega"
-   },
-   {
-    "no": 668,
-    "name": "超级火炎狮",
-    "en": "pyroar-mega"
-   },
-   {
-    "no": 678,
-    "name": "超级超能妙喵",
-    "en": "meowstic-mega"
-   },
-   {
-    "no": 687,
-    "name": "超级乌贼王",
-    "en": "malamar-mega"
-   },
-   {
-    "no": 689,
-    "name": "超级龟足巨铠",
-    "en": "barbaracle-mega"
-   },
-   {
-    "no": 691,
-    "name": "超级毒藻龙",
-    "en": "dragalge-mega"
-   },
-   {
-    "no": 718,
-    "name": "超级基格尔德",
-    "en": "zygarde-mega"
-   },
-   {
-    "no": 801,
-    "name": "超级玛机雅娜(现在的颜色)",
-    "en": "magearna-mega"
-   },
-   {
-    "no": 807,
-    "name": "超级捷拉奥拉",
-    "en": "zeraora-mega"
-   },
-   {
-    "no": 870,
-    "name": "超级列阵兵",
-    "en": "falinks-mega"
-   },
-   {
-    "no": 978,
-    "name": "超级米立龙(上弓姿势)",
-    "en": "tatsugiri-mega"
-   },
-   {
     "no": 1026,
     "name": "叶眉鸟",
     "en": "browt"
@@ -384,101 +289,6 @@
    }
   ],
   "static-showdown-shiny": [
-   {
-    "no": 26,
-    "name": "超级雷丘X",
-    "en": "raichu-mega-x"
-   },
-   {
-    "no": 26,
-    "name": "超级雷丘Y",
-    "en": "raichu-mega-y"
-   },
-   {
-    "no": 398,
-    "name": "超级姆克鹰",
-    "en": "staraptor-mega"
-   },
-   {
-    "no": 485,
-    "name": "超级席多蓝恩",
-    "en": "heatran-mega"
-   },
-   {
-    "no": 491,
-    "name": "超级达克莱伊",
-    "en": "darkrai-mega"
-   },
-   {
-    "no": 545,
-    "name": "超级蜈蚣王",
-    "en": "scolipede-mega"
-   },
-   {
-    "no": 550,
-    "name": "野蛮鲈鱼(红条纹)",
-    "en": "basculin-red-striped"
-   },
-   {
-    "no": 560,
-    "name": "超级头巾混混",
-    "en": "scrafty-mega"
-   },
-   {
-    "no": 604,
-    "name": "超级麻麻鳗鱼王",
-    "en": "eelektross-mega"
-   },
-   {
-    "no": 668,
-    "name": "超级火炎狮",
-    "en": "pyroar-mega"
-   },
-   {
-    "no": 678,
-    "name": "超级超能妙喵",
-    "en": "meowstic-mega"
-   },
-   {
-    "no": 687,
-    "name": "超级乌贼王",
-    "en": "malamar-mega"
-   },
-   {
-    "no": 689,
-    "name": "超级龟足巨铠",
-    "en": "barbaracle-mega"
-   },
-   {
-    "no": 691,
-    "name": "超级毒藻龙",
-    "en": "dragalge-mega"
-   },
-   {
-    "no": 718,
-    "name": "超级基格尔德",
-    "en": "zygarde-mega"
-   },
-   {
-    "no": 801,
-    "name": "超级玛机雅娜(现在的颜色)",
-    "en": "magearna-mega"
-   },
-   {
-    "no": 807,
-    "name": "超级捷拉奥拉",
-    "en": "zeraora-mega"
-   },
-   {
-    "no": 870,
-    "name": "超级列阵兵",
-    "en": "falinks-mega"
-   },
-   {
-    "no": 978,
-    "name": "超级米立龙(上弓姿势)",
-    "en": "tatsugiri-mega"
-   },
    {
     "no": 1026,
     "name": "叶眉鸟",

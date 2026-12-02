@@ -14,31 +14,10 @@
 | ADS `animated/showdown/shiny` | 3 | 1302 |
 | SPN `static/pokeos/normal` | 0 | 1305 |
 | SPS `static/pokeos/shiny` | 3 | 1302 |
-| SDN `static/showdown/normal` | 22 | 1283 |
-| SDS `static/showdown/shiny` | 22 | 1283 |
+| SDN `static/showdown/normal` | 3 | 1302 |
+| SDS `static/showdown/shiny` | 3 | 1302 |
 
-合计缺 **87** 个槽位（共 41 只，dex 条目 1305）。
-
-## DLC 新 Mega（源站未补）（18 只）
-
-- `#26` 超级雷丘X（`raichu-mega-x`）缺：SDN,SDS
-- `#26` 超级雷丘Y（`raichu-mega-y`）缺：SDN,SDS
-- `#398` 超级姆克鹰（`staraptor-mega`）缺：SDN,SDS
-- `#485` 超级席多蓝恩（`heatran-mega`）缺：SDN,SDS
-- `#491` 超级达克莱伊（`darkrai-mega`）缺：SDN,SDS
-- `#545` 超级蜈蚣王（`scolipede-mega`）缺：SDN,SDS
-- `#560` 超级头巾混混（`scrafty-mega`）缺：SDN,SDS
-- `#604` 超级麻麻鳗鱼王（`eelektross-mega`）缺：SDN,SDS
-- `#668` 超级火炎狮（`pyroar-mega`）缺：SDN,SDS
-- `#678` 超级超能妙喵（`meowstic-mega`）缺：SDN,SDS
-- `#687` 超级乌贼王（`malamar-mega`）缺：SDN,SDS
-- `#689` 超级龟足巨铠（`barbaracle-mega`）缺：SDN,SDS
-- `#691` 超级毒藻龙（`dragalge-mega`）缺：SDN,SDS
-- `#718` 超级基格尔德（`zygarde-mega`）缺：SDN,SDS
-- `#801` 超级玛机雅娜(现在的颜色)（`magearna-mega`）缺：SDN,SDS
-- `#807` 超级捷拉奥拉（`zeraora-mega`）缺：SDN,SDS
-- `#870` 超级列阵兵（`falinks-mega`）缺：SDN,SDS
-- `#978` 超级米立龙(上弓姿势)（`tatsugiri-mega`）缺：SDN,SDS
+合计缺 **49** 个槽位（共 22 只，dex 条目 1305）。
 
 ## Gen10（新作，源站只有静态普通图）（3 只）
 
@@ -71,9 +50,8 @@
 - `#844` 超极巨化沙螺蟒（`sandaconda-gmax`）缺：APN
 - `#892` 超极巨化武道熊师(一击流)（`urshifu-gmax`）缺：APN,APS
 
-## 其他（4 只）
+## 其他（3 只）
 
-- `#550` 野蛮鲈鱼(红条纹)（`basculin-red-striped`）缺：SDN,SDS
 - `#890` 无极汰那(无极巨化)（`eternatus-eternamax`）缺：APN,APS
 - `#1024` 太乐巴戈斯(普通)（`terapagos`）缺：APS
 - `#1025` 桃歹郎（`pecharunt`）缺：APS
