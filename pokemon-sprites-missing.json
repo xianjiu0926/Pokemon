@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02",
- "dexTotal": 1305,
+ "generated": "2026-12-03",
+ "dexTotal": 1315,
  "slots": {
   "animated-pokeos-normal": "animated/pokeos/normal",
   "animated-pokeos-shiny": "animated/pokeos/shiny",
@@ -13,36 +13,36 @@
  },
  "summary": {
   "animated-pokeos-normal": {
-   "have": 1292,
-   "missing": 13
+   "have": 1301,
+   "missing": 14
   },
   "animated-pokeos-shiny": {
-   "have": 1284,
-   "missing": 21
+   "have": 1286,
+   "missing": 29
   },
   "animated-showdown-normal": {
-   "have": 1302,
-   "missing": 3
+   "have": 1311,
+   "missing": 4
   },
   "animated-showdown-shiny": {
-   "have": 1302,
-   "missing": 3
+   "have": 1311,
+   "missing": 4
   },
   "static-pokeos-normal": {
-   "have": 1305,
+   "have": 1315,
    "missing": 0
   },
   "static-pokeos-shiny": {
-   "have": 1302,
+   "have": 1312,
    "missing": 3
   },
   "static-showdown-normal": {
-   "have": 1302,
-   "missing": 3
+   "have": 1311,
+   "missing": 4
   },
   "static-showdown-shiny": {
-   "have": 1302,
-   "missing": 3
+   "have": 1311,
+   "missing": 4
   }
  },
  "missing": {
@@ -61,6 +61,11 @@
     "no": 25,
     "name": "皮卡丘(世界帽子)",
     "en": "pikachu-world"
+   },
+   {
+    "no": 716,
+    "name": "哲尔尼亚斯(放松模式)",
+    "en": "xerneas-neutral"
    },
    {
     "no": 812,
@@ -165,6 +170,46 @@
     "en": "pikachu-world"
    },
    {
+    "no": 716,
+    "name": "哲尔尼亚斯(放松模式)",
+    "en": "xerneas-neutral"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(红色核心)",
+    "en": "minior-red"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(橙色核心)",
+    "en": "minior-orange"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(黄色核心)",
+    "en": "minior-yellow"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(绿色核心)",
+    "en": "minior-green"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(浅蓝色核心)",
+    "en": "minior-blue"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(蓝色核心)",
+    "en": "minior-indigo"
+   },
+   {
+    "no": 774,
+    "name": "小陨星(紫色核心)",
+    "en": "minior-violet"
+   },
+   {
     "no": 812,
     "name": "超极巨化轰擂金刚猩",
     "en": "rillaboom-gmax"
@@ -222,6 +267,11 @@
   ],
   "animated-showdown-normal": [
    {
+    "no": 774,
+    "name": "小陨星(红色核心)",
+    "en": "minior-red"
+   },
+   {
     "no": 1026,
     "name": "叶眉鸟",
     "en": "browt"
@@ -238,6 +288,11 @@
    }
   ],
   "animated-showdown-shiny": [
+   {
+    "no": 774,
+    "name": "小陨星(红色核心)",
+    "en": "minior-red"
+   },
    {
     "no": 1026,
     "name": "叶眉鸟",
@@ -273,6 +328,11 @@
   ],
   "static-showdown-normal": [
    {
+    "no": 774,
+    "name": "小陨星(红色核心)",
+    "en": "minior-red"
+   },
+   {
     "no": 1026,
     "name": "叶眉鸟",
     "en": "browt"
@@ -289,6 +349,11 @@
    }
   ],
   "static-showdown-shiny": [
+   {
+    "no": 774,
+    "name": "小陨星(红色核心)",
+    "en": "minior-red"
+   },
    {
     "no": 1026,
     "name": "叶眉鸟",
@@ -491,8 +556,6 @@
    "colossoil-f",
    "combee-f",
    "combusken-f",
-   "cramorant-gorging",
-   "cramorant-gulping",
    "croagunk-f",
    "crucibelle",
    "crucibelle-mega",
@@ -579,13 +642,7 @@
    "mimikyu-busted",
    "mimikyu-bustedtotem",
    "mimikyu-totem",
-   "minior-blue",
-   "minior-green",
-   "minior-indigo",
    "minior-meteor",
-   "minior-orange",
-   "minior-violet",
-   "minior-yellow",
    "mollux",
    "mumbao",
    "murkrow-f",
@@ -753,7 +810,6 @@
    "wobbuffet-f",
    "wooper-f",
    "xatu-f",
-   "xerneas-neutral",
    "zarude-dada",
    "zubat-f"
   ],
@@ -916,8 +972,6 @@
    "colossoil-f",
    "combee-f",
    "combusken-f",
-   "cramorant-gorging",
-   "cramorant-gulping",
    "croagunk-f",
    "crucibelle",
    "crucibelle-mega",
@@ -1002,13 +1056,7 @@
    "mimikyu-busted",
    "mimikyu-bustedtotem",
    "mimikyu-totem",
-   "minior-blue",
-   "minior-green",
-   "minior-indigo",
    "minior-meteor",
-   "minior-orange",
-   "minior-violet",
-   "minior-yellow",
    "mollux",
    "mr._mime",
    "mumbao",
@@ -1167,7 +1215,6 @@
    "wooper-f",
    "xatu-f",
    "xerneas-active",
-   "xerneas-neutral",
    "zarude-dada",
    "zubat-f"
   ],
@@ -1238,13 +1285,6 @@
    "dudunsparce-three-segment",
    "keldeo-resolute",
    "mimikyu-busted",
-   "minior-blue",
-   "minior-green",
-   "minior-indigo",
-   "minior-orange",
-   "minior-red",
-   "minior-violet",
-   "minior-yellow",
    "necrozma-dawn",
    "necrozma-dusk",
    "ogerpon-cornerstone-mask",
@@ -1286,7 +1326,6 @@
    "dudunsparce-three-segment",
    "keldeo-resolute",
    "mimikyu-busted",
-   "minior-red",
    "necrozma-dawn",
    "necrozma-dusk",
    "ogerpon-cornerstone-mask",
@@ -1372,8 +1411,6 @@
    "combee-f",
    "combusken-f",
    "coribalis",
-   "cramorant-gorging",
-   "cramorant-gulping",
    "cresceidon",
    "croagunk-f",
    "crucibelle",
@@ -1480,13 +1517,7 @@
    "miasmite",
    "milotic-f",
    "mimikyu-busted",
-   "minior-blue",
-   "minior-green",
-   "minior-indigo",
    "minior-meteor",
-   "minior-orange",
-   "minior-violet",
-   "minior-yellow",
    "missingno",
    "mollux",
    "monohm",
@@ -1699,7 +1730,6 @@
    "wobbuffet-f",
    "wooper-f",
    "xatu-f",
-   "xerneas-neutral",
    "zarude-dada",
    "zubat-f"
   ],
@@ -1765,8 +1795,6 @@
    "combee-f",
    "combusken-f",
    "coribalis",
-   "cramorant-gorging",
-   "cramorant-gulping",
    "cresceidon",
    "croagunk-f",
    "crucibelle",
@@ -1873,13 +1901,7 @@
    "miasmite",
    "milotic-f",
    "mimikyu-busted",
-   "minior-blue",
-   "minior-green",
-   "minior-indigo",
    "minior-meteor",
-   "minior-orange",
-   "minior-violet",
-   "minior-yellow",
    "mollux",
    "monohm",
    "mumbao",
@@ -2071,7 +2093,6 @@
    "wobbuffet-f",
    "wooper-f",
    "xatu-f",
-   "xerneas-neutral",
    "zarude-dada",
    "zubat-f"
   ]
